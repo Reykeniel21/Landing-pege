@@ -1,0 +1,229 @@
+body {
+    font-family: "Poppins", sans-serif;
+    color: #333;
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: grid;
+    grid-template-areas:
+        "header"
+        "acerca-de"
+        "como-ayudar"
+        "testimonio"
+        "galeria"
+        "suscripcion"
+        "footer";
+    grid-template-columns: 1fr;
+}
+
+/* Estilos generales */
+header,
+section,
+footer {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* Estilo del header */
+header {
+    background-color: #4e54c8;
+    color: #ffffff;
+    grid-area: header;
+    background: linear-gradient(135deg, #6b73ff 0%, #000dff 100%);
+    /* border-radius: 5%;
+    border-style: solid;
+    border-color: red; */
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+header p {
+    font-size: 1.2rem;
+    opacity: 0.8;
+}
+
+/* Estilos de la sección "Acerca de Nosotros" */
+#acerca-de {
+    grid-area: acerca-de;
+    background-color: #ffffff;
+    color: #333;
+}
+
+#acerca-de h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #4e54c8;
+    position: relative;
+}
+
+#acerca-de h2::after {
+    content: "";
+    width: 60px;
+    height: 4px;
+    background-color: #4e54c8;
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+#acerca-de p {
+    font-size: 1.1rem;
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.8;
+}
+
+/* Estilos de la sección "Cómo Puedes Ayudar" */
+#como-ayudar {
+    grid-area: como-ayudar;
+    background-color: #f0f4ff;
+}
+
+#como-ayudar h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #ff6347;
+    position: relative;
+}
+
+#como-ayudar h2::after {
+    content: "";
+    width: 60px;
+    height: 4px;
+    background-color: #ff6347;
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+#como-ayudar p {
+    font-size: 1.1rem;
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.8;
+}
+
+/* Estilos del footer */
+footer {
+    grid-area: footer;
+    background-color: #343a40;
+    color: #ffffff;
+    font-size: 1rem;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+footer p {
+    margin: 0;
+    font-size: 1rem;
+    opacity: 0.8;
+}
+
+/* Flexbox para los elementos dentro de las secciones */
+section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Responsividad para pantallas pequeñas */
+@media (max-width: 768px) {
+    header,
+    section,
+    footer {
+        padding: 40px 20px;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    header p {
+        font-size: 1rem;
+    }
+
+    .contenedor-testimonio {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contenedor-galeria {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    form {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+form{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.contenedor-testimonio{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.testimonio{
+    background-color: #ffffff;
+    padding: 20px;
+    max-width: 300px;
+    border-radius: 10px;
+}
+.contenedor-galeria {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.contenedor-galeria img{
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+/* formulario */
+a{
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #4e54c8;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.boton-volver{
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #4e54c8;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.boton-enviar{
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #4e54c8;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.boton-formulario{
+    display: none;
+}
